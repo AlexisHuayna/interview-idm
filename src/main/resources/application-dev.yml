@@ -1,0 +1,15 @@
+spring:
+  r2dbc:
+    url: r2dbc:h2:mem:///productdb?options=DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password:
+
+logging:
+  level:
+    com.company.productservice: DEBUG
+    org.springframework.r2dbc: DEBUG
+
+management:
+  endpoint:
+    health:
+      show-details: always

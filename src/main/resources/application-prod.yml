@@ -1,0 +1,15 @@
+spring:
+  r2dbc:
+    url: ${R2DBC_URL}
+    username: ${R2DBC_USERNAME}
+    password: ${R2DBC_PASSWORD}
+
+logging:
+  level:
+    root: WARN
+    com.company.productservice: INFO
+
+management:
+  endpoint:
+    health:
+      show-details: never
